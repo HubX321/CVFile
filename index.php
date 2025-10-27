@@ -5,6 +5,7 @@
 </head>
 <body>
   <h2>Step 1: Personal Information</h2>
+  <h2>Create your Cv easily</h2>
   <form action="db.php" method="post">
 
 <label for="Name">Full Name</label>
